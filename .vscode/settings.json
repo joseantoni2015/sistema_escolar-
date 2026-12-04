@@ -1,0 +1,9 @@
+{
+    "php.validate.enable": true,
+    "files.exclude": {
+        "**/.git": true,
+        "**/vendor": true
+    },
+    "editor.insertSpaces": true,
+    "editor.tabSize": 4
+}

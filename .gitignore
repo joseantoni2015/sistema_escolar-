@@ -1,0 +1,8 @@
+/vendor/
+/.env
+/storage/logs/*.log
+!.gitkeep
+.phpunit.cache/
+.idea/
+.DS_Store
+Thumbs.db

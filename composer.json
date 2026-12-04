@@ -1,0 +1,23 @@
+{
+    "name": "misistema/app",
+    "description": "Aplicación web MiSistema en PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Helpers/env.php",
+            "app/Helpers/functions.php"
+        ]
+    },
+    "scripts": {
+        "lint": "php tests/lint.php",
+        "test": "php tests/smoke.php"
+    }
+}
